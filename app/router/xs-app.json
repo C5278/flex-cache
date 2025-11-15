@@ -1,0 +1,23 @@
+{
+  "routes": [
+    {
+      "source": "^/keyuser/(.*)$",
+      "target": "$1",
+      "service": "com.sap.ui.flex.cf.keyuser",
+      "endpoint": "keyuser"
+    },
+    {
+      "source": "^/odata/v4/(.*)$",
+      "target": "/odata/v4/$1",
+      "destination": "srv-api",
+      "csrfProtection": true
+    },
+    {
+      "source": "^(.*)$",
+      "target": "$1",
+      "service": "html5-apps-repo-rt",
+      "authenticationType": "xsuaa"
+    }
+  ],
+  "welcomeFile": "/demobookslist"
+}
